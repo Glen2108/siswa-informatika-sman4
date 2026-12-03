@@ -2,7 +2,8 @@
    PORTAL CEK NILAI SISWA & COUNTDOWN TIMER MODULE
    =================================================================== */
 
-4. PORTAL CEK NILAI SISWA
+/* ===================================================================
+           4. PORTAL CEK NILAI SISWA
            =================================================================== */
         function setupAutocomplete() {
             const input = document.getElementById('searchNama');
@@ -223,7 +224,8 @@
 
         /* ===================================================================
 
-5. COUNTDOWN TIMER
+/* ===================================================================
+           5. COUNTDOWN TIMER
            =================================================================== */
         function setupCountdownTimer() {
             if (countdownTimerId) clearInterval(countdownTimerId);

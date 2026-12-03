@@ -26,6 +26,7 @@
             if (tab === 'portal') {
                 portalBtn.className = "flex items-center px-3 py-2 rounded-lg text-sm font-medium transition-all bg-emerald-600 text-white hover:bg-emerald-500";
                 adminBtn.className = "flex items-center px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition-all";
+                if (typeof lucide !== 'undefined') lucide.createIcons();
             } else {
                 adminBtn.className = "flex items-center px-3 py-2 rounded-lg text-sm font-medium transition-all bg-emerald-600 text-white hover:bg-emerald-500";
                 portalBtn.className = "flex items-center px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition-all";
@@ -33,6 +34,7 @@
                     renderAdminSiswaTable();
                     updateAnalyticsCharts();
                 }
+                if (typeof lucide !== 'undefined') lucide.createIcons();
             }
         }
 

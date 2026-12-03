@@ -2,7 +2,8 @@
    PANEL ADMIN, CRUD SISWA, PENGATURAN & ANALYTICS MODULE
    =================================================================== */
 
-6. ADMIN AUTHENTICATION & TABS
+/* ===================================================================
+           6. ADMIN AUTHENTICATION & TABS
            =================================================================== */
         function handleAdminLogin(e) {
             e.preventDefault();
@@ -50,7 +51,8 @@
 
         /* ===================================================================
 
-7. ADMIN CRUD SISWA
+/* ===================================================================
+           7. ADMIN CRUD SISWA
            =================================================================== */
         function renderAdminSiswaTable() {
             const tbody = document.getElementById('adminSiswaTableBody');
@@ -370,7 +372,8 @@
 
         /* ===================================================================
 
-8. SETTINGS & RELEASE CONTROL
+/* ===================================================================
+           8. SETTINGS & RELEASE CONTROL
            =================================================================== */
         function applySettingsUI() {
             const modeText = document.getElementById('modeText');
@@ -466,7 +469,8 @@
 
         /* ===================================================================
 
-9. ANALYTICS & CHART.JS
+/* ===================================================================
+           9. ANALYTICS & CHART.JS
            =================================================================== */
         function updateAnalyticsCharts() {
             if (studentsData.length === 0) return;
